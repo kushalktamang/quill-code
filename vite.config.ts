@@ -17,7 +17,7 @@ export default defineConfig({
     rules: {
       "vite-plus/prefer-vite-plus-imports": "error",
     },
-    ignorePatterns: ["dist", "build", "node_modules", "packages/httpStatus/src/**/*.ts"],
+    ignorePatterns: ["dist", "build", "node_modules", "packages/http-status/src/**/*.ts"],
   },
   run: {
     cache: true,
