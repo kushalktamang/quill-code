@@ -2,6 +2,13 @@
   "name": "quill-code",
   "version": "1.0.0",
   "private": true,
+  "description": "clone of opencode",
+  "license": "MIT",
+  "author": "Kushal Tamang <kushalktamang@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kushalktamang/quill-code.git"
+  },
   "workspaces": [
     "packages/*",
     "apps/*",
@@ -11,6 +18,9 @@
   "scripts": {
     "ready": "vp check && vp run -r test && vp run -r build",
     "dev": "vp run website#dev"
+  },
+  "dependencies": {
+    "winston": "catalog:"
   },
   "devDependencies": {
     "@quillcode/oxc": "workspace:*",
@@ -44,6 +54,7 @@
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@1.5.0",
-    "vite-plus": "1.5.0"
+    "vite-plus": "1.5.0",
+    "winston": "^3.19.0"
   }
 }
