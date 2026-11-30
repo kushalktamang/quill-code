@@ -35,6 +35,7 @@ export default defineConfig({
     "unicorn/filename-case": "off",
     "new-cap": ["error", { capIsNewExceptions: ["Scalar"] }],
     "import/no-namespace": "off",
+    "import/group-exports": "off",
 
     // Accidental console.log is a common review nitpick
     "no-console": "warn",
