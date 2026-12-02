@@ -1,5 +1,6 @@
-import winston from "winston";
 import { expect, test } from "vite-plus/test";
+import winston from "winston";
+
 import { createLogger } from "../src/index.ts";
 
 test("createLogger registers constructed Winston transports", () => {

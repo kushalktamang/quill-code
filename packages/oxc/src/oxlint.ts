@@ -36,6 +36,7 @@ export default defineConfig({
     "new-cap": ["error", { capIsNewExceptions: ["Scalar"] }],
     "import/no-namespace": "off",
     "import/group-exports": "off",
+    "import/exports-last": "off",
 
     // Accidental console.log is a common review nitpick
     "no-console": "warn",

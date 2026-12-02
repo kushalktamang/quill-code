@@ -1,4 +1,5 @@
 import { expect, test } from "vite-plus/test";
+
 import { HttpStatusCodes, HttpStatusPhrases } from "../src/index.ts";
 
 test("exports HTTP status codes and phrases", () => {

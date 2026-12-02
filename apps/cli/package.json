@@ -1,0 +1,31 @@
+{
+  "name": "cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:cli": "bun run --watch src/main.tsx",
+    "typecheck": "tsc --noEmit",
+    "dev": "vp dev",
+    "build": "tsc && vp build",
+    "preview": "vp preview"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.9.10",
+    "@opentui/react": "^0.9.10",
+    "hono": "catalog:",
+    "react": "^19.3.1",
+    "react-router": "^8.5.3",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "@types/react": "^19.3.3",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "engines": {
+    "bun": ">=1.4.4"
+  }
+}

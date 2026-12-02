@@ -1,4 +1,5 @@
 import { expect, test } from "vite-plus/test";
+
 import { oxfmt, oxlint } from "../src/index.ts";
 
 test("exports both configurations", () => {
