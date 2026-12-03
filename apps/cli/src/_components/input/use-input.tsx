@@ -2,6 +2,8 @@ import type { TextareaRenderable } from "@opentui/core";
 import { useRenderer } from "@opentui/react";
 import { useCallback, useEffect, useRef } from "react";
 
+import { useDialog } from "../../providers/dialog";
+import { useToast } from "../../providers/toast";
 import type { Command } from "../commands-menu";
 import useCommandMenu from "../commands-menu/use-command-menu";
 import type { Props } from "./types";
@@ -9,6 +11,8 @@ import type { Props } from "./types";
 function useInput({ onSubmit, disabled = false }: Props) {
   const textareaRef = useRef<TextareaRenderable>(null);
   const renderer = useRenderer();
+  const toast = useToast();
+  const dialog = useDialog();
 
   const {
     showCommandMenu,
@@ -71,9 +75,11 @@ function useInput({ onSubmit, disabled = false }: Props) {
         exit: () => {
           renderer.destroy();
         },
+        toast,
+        dialog,
       });
     },
-    [renderer],
+    [renderer, toast, dialog],
   );
 
   const handleCommandExecute = useCallback(

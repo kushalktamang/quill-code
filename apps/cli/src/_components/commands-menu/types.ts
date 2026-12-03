@@ -1,8 +1,13 @@
 import type { ScrollBoxRenderable } from "@opentui/core";
 import type { RefObject } from "react";
 
+import type { DialogContextValue } from "../../providers/dialog";
+import type { ToastContextValue } from "../../providers/toast";
+
 export interface CommandContext {
   exit: () => void;
+  toast: ToastContextValue;
+  dialog: DialogContextValue;
 }
 
 export interface Command {
