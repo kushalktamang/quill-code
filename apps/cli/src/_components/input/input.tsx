@@ -1,5 +1,5 @@
 import CommandMenu from "../commands-menu/command-menu";
-import StatusBar from "../status-bar";
+import StatusBar from "../ui/status-bar";
 import { BORDER_SIDES, INPUT_BORDER_CHARS, TEXTAREA_KEY_BINDINGS } from "./constants";
 import type { Props } from "./types";
 import useInput from "./use-input";
