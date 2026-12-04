@@ -7,7 +7,7 @@
     "dev:cli": "bun run --watch src/main.tsx",
     "typecheck": "tsc --noEmit",
     "dev": "vp dev",
-    "build": "tsc && vp build",
+    "build": "tsc && vp pack src/main.tsx",
     "preview": "vp preview"
   },
   "dependencies": {

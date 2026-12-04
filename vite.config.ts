@@ -1,5 +1,6 @@
-import { oxlint, oxfmt } from "@quillcode/oxc";
 import { defineConfig } from "vite-plus";
+
+import { oxlint, oxfmt } from "./packages/oxc/src/index.ts";
 
 export default defineConfig({
   fmt: {

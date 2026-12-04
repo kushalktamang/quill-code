@@ -4,12 +4,7 @@ import type { LoggerOptions } from "./types.ts";
 
 const { combine, timestamp, errors, colorize, json, simple } = winston.format;
 
-function createLogger({
-  service,
-  level = "info",
-  isProduction = false,
-  logDir = "logs",
-}: LoggerOptions) {
+function createLogger({ service, level, isProduction = false, logDir = "logs" }: LoggerOptions) {
   const fileOrConsole = (filename: string) =>
     isProduction
       ? new winston.transports.Console()
