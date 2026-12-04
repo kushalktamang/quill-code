@@ -17,5 +17,7 @@
     "isolatedModules": true,
     "verbatimModuleSyntax": true,
     "skipLibCheck": true
-  }
+  },
+  "include": ["src", "tests"],
+  "exclude": ["node_modules", "dist", "build"]
 }

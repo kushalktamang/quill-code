@@ -1,0 +1,31 @@
+{
+  "name": "@quillcode/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs"
+  },
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "build": "tsc && vp pack src/index.ts",
+    "preview": "vp preview"
+  },
+  "dependencies": {
+    "@asteasolutions/zod-to-openapi": "^9.1.0",
+    "@hono/zod-openapi": "^1.6.4",
+    "@quillcode/database": "workspace:*",
+    "@quillcode/http-status": "workspace:*",
+    "@quillcode/logger": "workspace:*",
+    "@quillcode/shared": "workspace:*",
+    "@scalar/hono-api-reference": "^0.12.29",
+    "dotenv": "catalog:",
+    "hono": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}
