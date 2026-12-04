@@ -3,12 +3,18 @@ import { createMemoryRouter, RouterProvider } from "react-router";
 
 import Root from "./___root";
 import Home from "./screens/home";
+import NewSession from "./screens/new-sessions";
+import Session from "./screens/sessions";
 
 const router = createMemoryRouter([
   {
     path: "/",
     element: <Root />,
-    children: [{ index: true, element: <Home /> }],
+    children: [
+      { index: true, element: <Home /> },
+      { path: "sessions/new", element: <NewSession /> },
+      { path: "sessions/:id", element: <Session /> },
+    ],
   },
 ]);
 
